@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Excel temp files
+~$*.xlsx
+
+# Docker
+*.log
+
+# OS
+.DS_Store
